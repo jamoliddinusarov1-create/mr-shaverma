@@ -1,0 +1,15 @@
+{
+  "name": "mr-shaverma-sayt",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Mr. Shaverma (Termiz) — tez ishlaydigan bir sahifali sayt",
+  "scripts": {
+    "build": "node build.js",
+    "serve": "npx --yes serve ../sayt"
+  },
+  "devDependencies": {
+    "esbuild": "^0.24.0",
+    "html-minifier-terser": "^7.2.0",
+    "svgo": "^3.3.2"
+  }
+}

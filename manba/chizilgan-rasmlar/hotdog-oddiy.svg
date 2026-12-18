@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+<defs>
+<radialGradient id="bg" cx="50%" cy="45%" r="60%"><stop offset="0" stop-color="#fff" stop-opacity=".9"/><stop offset=".55" stop-color="#FFE9A8" stop-opacity=".9"/><stop offset="1" stop-color="#FFE9A8" stop-opacity="0"/></radialGradient>
+<linearGradient id="bun" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFC46B"/><stop offset=".6" stop-color="#F09A35"/><stop offset="1" stop-color="#D8761E"/></linearGradient>
+<linearGradient id="bunL" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFD9A0"/><stop offset="1" stop-color="#F2AE55"/></linearGradient>
+<linearGradient id="saus" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E0603F"/><stop offset=".5" stop-color="#B8381F"/><stop offset="1" stop-color="#7E2112"/></linearGradient>
+<linearGradient id="patty" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8A4A26"/><stop offset="1" stop-color="#4E2410"/></linearGradient>
+<linearGradient id="lav" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#E9BE7A"/><stop offset=".45" stop-color="#FBE3B4"/><stop offset="1" stop-color="#DDA960"/></linearGradient>
+<linearGradient id="paper" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#C92A1F"/><stop offset=".45" stop-color="#F04A36"/><stop offset="1" stop-color="#B8241A"/></linearGradient>
+
+</defs>
+<circle cx="200" cy="150" r="140" fill="url(#bg)"/>
+<circle cx="323" cy="61" r="4" fill="#fff" opacity=".7"/><circle cx="163" cy="38" r="3" fill="#fff" opacity=".7"/><circle cx="104" cy="260" r="5" fill="#fff" opacity=".7"/><circle cx="41" cy="159" r="4" fill="#fff" opacity=".7"/><circle cx="369" cy="65" r="4" fill="#fff" opacity=".7"/><path d="M78 111L81 117L87 120L81 123L78 129L75 123L69 120L75 117Z" fill="#fff" opacity=".85"/>
+<ellipse cx="200" cy="262" rx="135" ry="13" fill="#5a2a0a" opacity=".16"/>
+<g transform="rotate(-7 200 180)">
+<path d="M72,185 Q70,142 116,138 L284,138 Q330,142 328,185 Z" fill="url(#bunL)"/>
+<rect x="50" y="150" width="300" height="38" rx="19" fill="url(#saus)"/>
+<path d="M72,158 L328,158" stroke="#FF9A7E" stroke-width="5" stroke-linecap="round" opacity=".7"/>
+<path d="M90,176 l14,-8" stroke="#5E170A" stroke-width="3" stroke-linecap="round" opacity=".5"/>
+<path d="M128,176 l14,-8" stroke="#5E170A" stroke-width="3" stroke-linecap="round" opacity=".5"/>
+<path d="M166,176 l14,-8" stroke="#5E170A" stroke-width="3" stroke-linecap="round" opacity=".5"/>
+<path d="M204,176 l14,-8" stroke="#5E170A" stroke-width="3" stroke-linecap="round" opacity=".5"/>
+<path d="M242,176 l14,-8" stroke="#5E170A" stroke-width="3" stroke-linecap="round" opacity=".5"/>
+<path d="M280,176 l14,-8" stroke="#5E170A" stroke-width="3" stroke-linecap="round" opacity=".5"/>
+<path d="M318,176 l14,-8" stroke="#5E170A" stroke-width="3" stroke-linecap="round" opacity=".5"/>
+<path d="M66,178 Q68,230 122,232 L278,232 Q332,230 334,178 Q200,196 66,178 Z" fill="url(#bun)"/>
+<path d="M102,214 Q200,226 298,214" stroke="#fff" stroke-width="5" fill="none" opacity=".3" stroke-linecap="round"/>
+<ellipse cx="110" cy="148" rx="15" ry="7" fill="#9BE07A" stroke="#4E9E2C" stroke-width="2"/><ellipse cx="110" cy="148" rx="8" ry="3.5" fill="#D9F5C8"/><ellipse cx="146" cy="148" rx="15" ry="7" fill="#9BE07A" stroke="#4E9E2C" stroke-width="2"/><ellipse cx="146" cy="148" rx="8" ry="3.5" fill="#D9F5C8"/><ellipse cx="182" cy="148" rx="15" ry="7" fill="#9BE07A" stroke="#4E9E2C" stroke-width="2"/><ellipse cx="182" cy="148" rx="8" ry="3.5" fill="#D9F5C8"/><ellipse cx="218" cy="148" rx="15" ry="7" fill="#9BE07A" stroke="#4E9E2C" stroke-width="2"/><ellipse cx="218" cy="148" rx="8" ry="3.5" fill="#D9F5C8"/><ellipse cx="254" cy="148" rx="15" ry="7" fill="#9BE07A" stroke="#4E9E2C" stroke-width="2"/><ellipse cx="254" cy="148" rx="8" ry="3.5" fill="#D9F5C8"/><ellipse cx="290" cy="148" rx="15" ry="7" fill="#9BE07A" stroke="#4E9E2C" stroke-width="2"/><ellipse cx="290" cy="148" rx="8" ry="3.5" fill="#D9F5C8"/><polyline points="80.0,150.0 95.0,162.0 110.0,150.0 125.0,162.0 140.0,150.0 155.0,162.0 170.0,150.0 185.0,162.0 200.0,150.0 215.0,162.0 230.0,150.0 245.0,162.0 260.0,150.0 275.0,162.0 290.0,150.0 305.0,162.0 320.0,150.0" fill="none" stroke="#E0261B" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/><polyline points="90.0,157.0 105.7,167.0 121.4,157.0 137.1,167.0 152.9,157.0 168.6,167.0 184.3,157.0 200.0,167.0 215.7,157.0 231.4,167.0 247.1,157.0 262.9,167.0 278.6,157.0 294.3,167.0 310.0,157.0" fill="none" stroke="#FFF3E0" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+</svg>
